@@ -62,7 +62,7 @@ Arguments against:
 
 k. A sequence of integers means that a translation layer can use an array to translate from application handles to implementation handles
 
-## Non-decision
+## Non-decision on symbol visibility
 
 We discussed but made no decision about symbol visibility.  We will address this later.
 
